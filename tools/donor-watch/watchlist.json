@@ -1,7 +1,7 @@
 {
   "lots": {
     "copart:17694723": {
-      "seen": "2026-12-24T22:20:27.112195+00:00",
+      "seen": "2026-12-25T03:54:03.336790+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -39,7 +39,7 @@
       "url": "https://www.copart.com/lot/25875430"
     },
     "copart:26503690": {
-      "seen": "2026-12-24T22:20:27.112263+00:00",
+      "seen": "2026-12-25T03:54:03.336856+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -58,7 +58,7 @@
       "url": "https://www.copart.com/lot/26503690"
     },
     "copart:26691389": {
-      "seen": "2026-12-24T22:20:27.112289+00:00",
+      "seen": "2026-12-25T03:54:03.336878+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -77,7 +77,7 @@
       "url": "https://www.copart.com/lot/26691389"
     },
     "copart:28170579": {
-      "seen": "2026-12-24T22:20:27.112300+00:00",
+      "seen": "2026-12-25T03:54:03.336889+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -96,7 +96,7 @@
       "url": "https://www.copart.com/lot/28170579"
     },
     "copart:28923079": {
-      "seen": "2026-12-24T22:20:27.112308+00:00",
+      "seen": "2026-12-25T03:54:03.336896+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -134,7 +134,7 @@
       "url": "https://www.copart.com/lot/29700370"
     },
     "copart:30172200": {
-      "seen": "2026-12-24T22:20:27.112315+00:00",
+      "seen": "2026-12-25T03:54:03.336903+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -172,7 +172,7 @@
       "url": "https://www.copart.com/lot/30356560"
     },
     "copart:31491332": {
-      "seen": "2026-12-24T22:20:27.112321+00:00",
+      "seen": "2026-12-25T03:54:03.336910+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -210,7 +210,7 @@
       "url": "https://www.copart.com/lot/31696251"
     },
     "copart:31952712": {
-      "seen": "2026-12-24T22:20:27.112328+00:00",
+      "seen": "2026-12-25T03:54:03.336916+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -305,7 +305,7 @@
       "url": "https://www.copart.com/lot/33136450"
     },
     "copart:33816009": {
-      "seen": "2026-12-24T22:20:27.112334+00:00",
+      "seen": "2026-12-25T03:54:03.336922+00:00",
       "verdict": "reject",
       "human": "pending",
       "source": "copart",
@@ -1514,7 +1514,7 @@
       "needs_manual_review": true
     },
     "copart:34942429": {
-      "seen": "2026-12-24T22:20:27.112372+00:00",
+      "seen": "2026-12-25T03:54:03.336955+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -2589,7 +2589,7 @@
       "needs_manual_review": true
     },
     "copart:35132240": {
-      "seen": "2026-12-24T22:20:27.112383+00:00",
+      "seen": "2026-12-25T03:54:03.336965+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -10923,7 +10923,7 @@
       "needs_manual_review": true
     },
     "copart:36488673": {
-      "seen": "2026-12-24T22:20:27.112394+00:00",
+      "seen": "2026-12-25T03:54:03.336975+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -31560,7 +31560,7 @@
       "needs_manual_review": true
     },
     "copart:36750391": {
-      "seen": "2026-12-24T22:20:27.112404+00:00",
+      "seen": "2026-12-25T03:54:03.336985+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -32107,7 +32107,7 @@
       "needs_manual_review": true
     },
     "copart:34151211": {
-      "seen": "2026-12-24T22:20:27.112343+00:00",
+      "seen": "2026-12-25T03:54:03.336930+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -35720,7 +35720,7 @@
       "needs_manual_review": true
     },
     "iaai:46623803": {
-      "seen": "2026-12-24T22:20:27.112945+00:00",
+      "seen": "2026-12-25T03:54:03.337553+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -36520,7 +36520,7 @@
       "needs_manual_review": true
     },
     "iaai:46766489": {
-      "seen": "2026-12-24T22:20:27.112546+00:00",
+      "seen": "2026-12-25T03:54:03.337126+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -37356,7 +37356,7 @@
       "needs_manual_review": true
     },
     "iaai:47019555": {
-      "seen": "2026-12-24T22:20:27.112977+00:00",
+      "seen": "2026-12-25T03:54:03.337582+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -37785,7 +37785,7 @@
       "needs_manual_review": true
     },
     "copart:36925234": {
-      "seen": "2026-12-24T22:20:27.112413+00:00",
+      "seen": "2026-12-25T03:54:03.336994+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -37947,7 +37947,7 @@
       "needs_manual_review": true
     },
     "copart:36995903": {
-      "seen": "2026-12-24T22:20:27.112420+00:00",
+      "seen": "2026-12-25T03:54:03.337001+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -39374,7 +39374,7 @@
       "needs_manual_review": true
     },
     "copart:36998864": {
-      "seen": "2026-12-24T22:20:27.112429+00:00",
+      "seen": "2026-12-25T03:54:03.337010+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -39833,7 +39833,7 @@
       "needs_manual_review": true
     },
     "iaai:47258705": {
-      "seen": "2026-12-24T22:20:27.112698+00:00",
+      "seen": "2026-12-25T03:54:03.337284+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -40952,7 +40952,7 @@
       "needs_manual_review": true
     },
     "copart:37036862": {
-      "seen": "2026-12-24T22:20:27.112437+00:00",
+      "seen": "2026-12-25T03:54:03.337018+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -41389,7 +41389,7 @@
       "needs_manual_review": true
     },
     "copart:37103204": {
-      "seen": "2026-12-24T22:20:27.112445+00:00",
+      "seen": "2026-12-25T03:54:03.337025+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -41408,7 +41408,7 @@
       "url": "https://www.copart.com/lot/37103204"
     },
     "iaai:45094072": {
-      "seen": "2026-12-24T22:20:27.112953+00:00",
+      "seen": "2026-12-25T03:54:03.337560+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -41463,7 +41463,7 @@
       "needs_manual_review": true
     },
     "iaai:46870098": {
-      "seen": "2026-12-24T22:20:27.112502+00:00",
+      "seen": "2026-12-25T03:54:03.337082+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -41738,7 +41738,7 @@
       "needs_manual_review": true
     },
     "iaai:47205784": {
-      "seen": "2026-12-24T22:20:27.112843+00:00",
+      "seen": "2026-12-25T03:54:03.337445+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -41793,7 +41793,7 @@
       "needs_manual_review": true
     },
     "iaai:47313849": {
-      "seen": "2026-12-24T22:20:27.112909+00:00",
+      "seen": "2026-12-25T03:54:03.337514+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -42156,7 +42156,7 @@
       "needs_manual_review": true
     },
     "iaai:47249107": {
-      "seen": "2026-12-24T22:20:27.113060+00:00",
+      "seen": "2026-12-25T03:54:03.337665+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -42274,7 +42274,7 @@
       "needs_manual_review": true
     },
     "iaai:46763909": {
-      "seen": "2026-12-24T22:20:27.113269+00:00",
+      "seen": "2026-12-25T03:54:03.337898+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43000,7 +43000,7 @@
       "needs_manual_review": true
     },
     "iaai:47363062": {
-      "seen": "2026-12-24T22:20:27.112526+00:00",
+      "seen": "2026-12-25T03:54:03.337106+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43022,7 +43022,7 @@
       "needs_manual_review": true
     },
     "iaai:47250423": {
-      "seen": "2026-12-24T22:20:27.112584+00:00",
+      "seen": "2026-12-25T03:54:03.337163+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43033,7 +43033,7 @@
       "needs_manual_review": true
     },
     "iaai:47239797": {
-      "seen": "2026-12-24T22:20:27.112595+00:00",
+      "seen": "2026-12-25T03:54:03.337174+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43044,7 +43044,7 @@
       "needs_manual_review": true
     },
     "iaai:47204420": {
-      "seen": "2026-12-24T22:20:27.112605+00:00",
+      "seen": "2026-12-25T03:54:03.337184+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43055,7 +43055,7 @@
       "needs_manual_review": true
     },
     "iaai:47183145": {
-      "seen": "2026-12-24T22:20:27.112622+00:00",
+      "seen": "2026-12-25T03:54:03.337202+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43088,7 +43088,7 @@
       "needs_manual_review": true
     },
     "iaai:46967560": {
-      "seen": "2026-12-24T22:20:27.112660+00:00",
+      "seen": "2026-12-25T03:54:03.337244+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43099,7 +43099,7 @@
       "needs_manual_review": true
     },
     "iaai:46917626": {
-      "seen": "2026-12-24T22:20:27.112670+00:00",
+      "seen": "2026-12-25T03:54:03.337255+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43154,7 +43154,7 @@
       "needs_manual_review": true
     },
     "iaai:47006769": {
-      "seen": "2026-12-24T22:20:27.112754+00:00",
+      "seen": "2026-12-25T03:54:03.337348+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43209,7 +43209,7 @@
       "needs_manual_review": true
     },
     "iaai:46929512": {
-      "seen": "2026-12-24T22:20:27.112817+00:00",
+      "seen": "2026-12-25T03:54:03.337418+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43242,7 +43242,7 @@
       "needs_manual_review": true
     },
     "iaai:46655684": {
-      "seen": "2026-12-24T22:20:27.112861+00:00",
+      "seen": "2026-12-25T03:54:03.337463+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43264,7 +43264,7 @@
       "needs_manual_review": true
     },
     "iaai:44170252": {
-      "seen": "2026-12-24T22:20:27.112880+00:00",
+      "seen": "2026-12-25T03:54:03.337485+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43275,7 +43275,7 @@
       "needs_manual_review": true
     },
     "iaai:47204946": {
-      "seen": "2026-12-24T22:20:27.112931+00:00",
+      "seen": "2026-12-25T03:54:03.337538+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43319,7 +43319,7 @@
       "needs_manual_review": true
     },
     "iaai:47141281": {
-      "seen": "2026-12-24T22:20:27.112966+00:00",
+      "seen": "2026-12-25T03:54:03.337570+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43330,7 +43330,7 @@
       "needs_manual_review": true
     },
     "iaai:46916123": {
-      "seen": "2026-12-24T22:20:27.112986+00:00",
+      "seen": "2026-12-25T03:54:03.337592+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43363,7 +43363,7 @@
       "needs_manual_review": true
     },
     "iaai:47111910": {
-      "seen": "2026-12-24T22:20:27.113078+00:00",
+      "seen": "2026-12-25T03:54:03.337682+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43429,7 +43429,7 @@
       "needs_manual_review": true
     },
     "iaai:47000954": {
-      "seen": "2026-12-24T22:20:27.113223+00:00",
+      "seen": "2026-12-25T03:54:03.337839+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43484,7 +43484,7 @@
       "needs_manual_review": true
     },
     "iaai:46861633": {
-      "seen": "2026-12-24T22:20:27.113258+00:00",
+      "seen": "2026-12-25T03:54:03.337888+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43495,7 +43495,7 @@
       "needs_manual_review": true
     },
     "iaai:46730120": {
-      "seen": "2026-12-24T22:20:27.113279+00:00",
+      "seen": "2026-12-25T03:54:03.337908+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43572,7 +43572,7 @@
       "needs_manual_review": true
     },
     "iaai:46943076": {
-      "seen": "2026-12-24T22:20:27.112722+00:00",
+      "seen": "2026-12-25T03:54:03.337311+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43583,7 +43583,7 @@
       "needs_manual_review": true
     },
     "iaai:47051135": {
-      "seen": "2026-12-24T22:20:27.112744+00:00",
+      "seen": "2026-12-25T03:54:03.337336+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43627,7 +43627,7 @@
       "needs_manual_review": true
     },
     "iaai:47096669": {
-      "seen": "2026-12-24T22:20:27.112480+00:00",
+      "seen": "2026-12-25T03:54:03.337060+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43638,7 +43638,7 @@
       "needs_manual_review": true
     },
     "iaai:47384740": {
-      "seen": "2026-12-24T22:20:27.112680+00:00",
+      "seen": "2026-12-25T03:54:03.337266+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43649,7 +43649,7 @@
       "needs_manual_review": true
     },
     "iaai:47280562": {
-      "seen": "2026-12-24T22:20:27.112771+00:00",
+      "seen": "2026-12-25T03:54:03.337366+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43660,7 +43660,7 @@
       "needs_manual_review": true
     },
     "iaai:46554544": {
-      "seen": "2026-12-24T22:20:27.112871+00:00",
+      "seen": "2026-12-25T03:54:03.337474+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43693,7 +43693,7 @@
       "needs_manual_review": true
     },
     "iaai:46673645": {
-      "seen": "2026-12-24T22:20:27.113161+00:00",
+      "seen": "2026-12-25T03:54:03.337781+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43704,7 +43704,7 @@
       "needs_manual_review": true
     },
     "iaai:46554584": {
-      "seen": "2026-12-24T22:20:27.113170+00:00",
+      "seen": "2026-12-25T03:54:03.337792+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43726,7 +43726,7 @@
       "needs_manual_review": true
     },
     "iaai:47359688": {
-      "seen": "2026-12-24T22:20:27.113301+00:00",
+      "seen": "2026-12-25T03:54:03.337933+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43803,7 +43803,7 @@
       "needs_manual_review": true
     },
     "iaai:47003133": {
-      "seen": "2026-12-24T22:20:27.112808+00:00",
+      "seen": "2026-12-25T03:54:03.337407+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43836,7 +43836,7 @@
       "needs_manual_review": true
     },
     "iaai:46881253": {
-      "seen": "2026-12-24T22:20:27.113138+00:00",
+      "seen": "2026-12-25T03:54:03.337734+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43869,7 +43869,7 @@
       "needs_manual_review": true
     },
     "iaai:47378442": {
-      "seen": "2026-12-24T22:20:27.113241+00:00",
+      "seen": "2026-12-25T03:54:03.337855+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43935,7 +43935,7 @@
       "needs_manual_review": true
     },
     "iaai:47413065": {
-      "seen": "2026-12-24T22:20:27.112892+00:00",
+      "seen": "2026-12-25T03:54:03.337497+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43946,7 +43946,7 @@
       "needs_manual_review": true
     },
     "iaai:46877752": {
-      "seen": "2026-12-24T22:20:27.113145+00:00",
+      "seen": "2026-12-25T03:54:03.337741+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44155,7 +44155,7 @@
       "needs_manual_review": true
     },
     "iaai:47441637": {
-      "seen": "2026-12-24T22:20:27.113020+00:00",
+      "seen": "2026-12-25T03:54:03.337625+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44353,7 +44353,7 @@
       "needs_manual_review": true
     },
     "copart:37170884": {
-      "seen": "2026-12-24T22:20:27.112452+00:00",
+      "seen": "2026-12-25T03:54:03.337033+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -44372,7 +44372,7 @@
       "url": "https://www.copart.com/lot/37170884"
     },
     "iaai:47356106": {
-      "seen": "2026-12-24T22:20:27.112466+00:00",
+      "seen": "2026-12-25T03:54:03.337047+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44383,7 +44383,7 @@
       "needs_manual_review": true
     },
     "iaai:46879440": {
-      "seen": "2026-12-24T22:20:27.112489+00:00",
+      "seen": "2026-12-25T03:54:03.337069+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44394,7 +44394,7 @@
       "needs_manual_review": true
     },
     "iaai:46009676": {
-      "seen": "2026-12-24T22:20:27.112509+00:00",
+      "seen": "2026-12-25T03:54:03.337089+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44405,7 +44405,7 @@
       "needs_manual_review": true
     },
     "iaai:45827941": {
-      "seen": "2026-12-24T22:20:27.112516+00:00",
+      "seen": "2026-12-25T03:54:03.337098+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44416,7 +44416,7 @@
       "needs_manual_review": true
     },
     "iaai:47161005": {
-      "seen": "2026-12-24T22:20:27.112534+00:00",
+      "seen": "2026-12-25T03:54:03.337113+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44427,7 +44427,7 @@
       "needs_manual_review": true
     },
     "iaai:47302183": {
-      "seen": "2026-12-24T22:20:27.112553+00:00",
+      "seen": "2026-12-25T03:54:03.337134+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44438,7 +44438,7 @@
       "needs_manual_review": true
     },
     "iaai:47271955": {
-      "seen": "2026-12-24T22:20:27.112560+00:00",
+      "seen": "2026-12-25T03:54:03.337141+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44449,7 +44449,7 @@
       "needs_manual_review": true
     },
     "iaai:47267404": {
-      "seen": "2026-12-24T22:20:27.112572+00:00",
+      "seen": "2026-12-25T03:54:03.337152+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44460,7 +44460,7 @@
       "needs_manual_review": true
     },
     "iaai:47184312": {
-      "seen": "2026-12-24T22:20:27.112612+00:00",
+      "seen": "2026-12-25T03:54:03.337192+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44471,7 +44471,7 @@
       "needs_manual_review": true
     },
     "iaai:47147734": {
-      "seen": "2026-12-24T22:20:27.112629+00:00",
+      "seen": "2026-12-25T03:54:03.337211+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44482,7 +44482,7 @@
       "needs_manual_review": true
     },
     "iaai:47143924": {
-      "seen": "2026-12-24T22:20:27.112636+00:00",
+      "seen": "2026-12-25T03:54:03.337218+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44493,7 +44493,7 @@
       "needs_manual_review": true
     },
     "iaai:47012217": {
-      "seen": "2026-12-24T22:20:27.112644+00:00",
+      "seen": "2026-12-25T03:54:03.337226+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44504,7 +44504,7 @@
       "needs_manual_review": true
     },
     "iaai:46987785": {
-      "seen": "2026-12-24T22:20:27.112650+00:00",
+      "seen": "2026-12-25T03:54:03.337234+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44515,7 +44515,7 @@
       "needs_manual_review": true
     },
     "iaai:47371116": {
-      "seen": "2026-12-24T22:20:27.112686+00:00",
+      "seen": "2026-12-25T03:54:03.337272+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44526,7 +44526,7 @@
       "needs_manual_review": true
     },
     "iaai:47165017": {
-      "seen": "2026-12-24T22:20:27.112705+00:00",
+      "seen": "2026-12-25T03:54:03.337291+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44537,7 +44537,7 @@
       "needs_manual_review": true
     },
     "iaai:47092466": {
-      "seen": "2026-12-24T22:20:27.112712+00:00",
+      "seen": "2026-12-25T03:54:03.337300+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44548,7 +44548,7 @@
       "needs_manual_review": true
     },
     "iaai:46763292": {
-      "seen": "2026-12-24T22:20:27.112728+00:00",
+      "seen": "2026-12-25T03:54:03.337318+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44559,7 +44559,7 @@
       "needs_manual_review": true
     },
     "iaai:46648687": {
-      "seen": "2026-12-24T22:20:27.112735+00:00",
+      "seen": "2026-12-25T03:54:03.337325+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44570,7 +44570,7 @@
       "needs_manual_review": true
     },
     "iaai:46829496": {
-      "seen": "2026-12-24T22:20:27.112760+00:00",
+      "seen": "2026-12-25T03:54:03.337355+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44581,7 +44581,7 @@
       "needs_manual_review": true
     },
     "iaai:47259842": {
-      "seen": "2026-12-24T22:20:27.112777+00:00",
+      "seen": "2026-12-25T03:54:03.337374+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44592,7 +44592,7 @@
       "needs_manual_review": true
     },
     "iaai:47203529": {
-      "seen": "2026-12-24T22:20:27.112784+00:00",
+      "seen": "2026-12-25T03:54:03.337382+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44603,7 +44603,7 @@
       "needs_manual_review": true
     },
     "iaai:47147250": {
-      "seen": "2026-12-24T22:20:27.112790+00:00",
+      "seen": "2026-12-25T03:54:03.337389+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44614,7 +44614,7 @@
       "needs_manual_review": true
     },
     "iaai:47146715": {
-      "seen": "2026-12-24T22:20:27.112797+00:00",
+      "seen": "2026-12-25T03:54:03.337396+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44625,7 +44625,7 @@
       "needs_manual_review": true
     },
     "iaai:47331221": {
-      "seen": "2026-12-24T22:20:27.112824+00:00",
+      "seen": "2026-12-25T03:54:03.337426+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44636,7 +44636,7 @@
       "needs_manual_review": true
     },
     "iaai:47224896": {
-      "seen": "2026-12-24T22:20:27.112831+00:00",
+      "seen": "2026-12-25T03:54:03.337433+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44647,7 +44647,7 @@
       "needs_manual_review": true
     },
     "iaai:47180902": {
-      "seen": "2026-12-24T22:20:27.112849+00:00",
+      "seen": "2026-12-25T03:54:03.337452+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44658,7 +44658,7 @@
       "needs_manual_review": true
     },
     "iaai:47341841": {
-      "seen": "2026-12-24T22:20:27.112898+00:00",
+      "seen": "2026-12-25T03:54:03.337503+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44669,7 +44669,7 @@
       "needs_manual_review": true
     },
     "iaai:47250723": {
-      "seen": "2026-12-24T22:20:27.112915+00:00",
+      "seen": "2026-12-25T03:54:03.337521+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44680,7 +44680,7 @@
       "needs_manual_review": true
     },
     "iaai:47214333": {
-      "seen": "2026-12-24T22:20:27.112922+00:00",
+      "seen": "2026-12-25T03:54:03.337528+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44691,7 +44691,7 @@
       "needs_manual_review": true
     },
     "iaai:46720085": {
-      "seen": "2026-12-24T22:20:27.112937+00:00",
+      "seen": "2026-12-25T03:54:03.337545+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44702,7 +44702,7 @@
       "needs_manual_review": true
     },
     "iaai:46264793": {
-      "seen": "2026-12-24T22:20:27.112993+00:00",
+      "seen": "2026-12-25T03:54:03.337599+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44713,7 +44713,7 @@
       "needs_manual_review": true
     },
     "iaai:47111700": {
-      "seen": "2026-12-24T22:20:27.113001+00:00",
+      "seen": "2026-12-25T03:54:03.337606+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44724,7 +44724,7 @@
       "needs_manual_review": true
     },
     "iaai:46828205": {
-      "seen": "2026-12-24T22:20:27.113009+00:00",
+      "seen": "2026-12-25T03:54:03.337614+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44735,7 +44735,7 @@
       "needs_manual_review": true
     },
     "iaai:47436145": {
-      "seen": "2026-12-24T22:20:27.113027+00:00",
+      "seen": "2026-12-25T03:54:03.337633+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44746,7 +44746,7 @@
       "needs_manual_review": true
     },
     "iaai:47416041": {
-      "seen": "2026-12-24T22:20:27.113035+00:00",
+      "seen": "2026-12-25T03:54:03.337639+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44757,7 +44757,7 @@
       "needs_manual_review": true
     },
     "iaai:47411961": {
-      "seen": "2026-12-24T22:20:27.113042+00:00",
+      "seen": "2026-12-25T03:54:03.337647+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44768,7 +44768,7 @@
       "needs_manual_review": true
     },
     "iaai:47327583": {
-      "seen": "2026-12-24T22:20:27.113049+00:00",
+      "seen": "2026-12-25T03:54:03.337654+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44779,7 +44779,7 @@
       "needs_manual_review": true
     },
     "iaai:47171023": {
-      "seen": "2026-12-24T22:20:27.113068+00:00",
+      "seen": "2026-12-25T03:54:03.337671+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44790,7 +44790,7 @@
       "needs_manual_review": true
     },
     "iaai:47072486": {
-      "seen": "2026-12-24T22:20:27.113085+00:00",
+      "seen": "2026-12-25T03:54:03.337689+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44812,7 +44812,7 @@
       "needs_manual_review": true
     },
     "iaai:47012627": {
-      "seen": "2026-12-24T22:20:27.113108+00:00",
+      "seen": "2026-12-25T03:54:03.337696+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44823,7 +44823,7 @@
       "needs_manual_review": true
     },
     "iaai:46917700": {
-      "seen": "2026-12-24T22:20:27.113114+00:00",
+      "seen": "2026-12-25T03:54:03.337710+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44834,7 +44834,7 @@
       "needs_manual_review": true
     },
     "iaai:46890791": {
-      "seen": "2026-12-24T22:20:27.113121+00:00",
+      "seen": "2026-12-25T03:54:03.337717+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44845,7 +44845,7 @@
       "needs_manual_review": true
     },
     "iaai:46085057": {
-      "seen": "2026-12-24T22:20:27.113128+00:00",
+      "seen": "2026-12-25T03:54:03.337724+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44856,7 +44856,7 @@
       "needs_manual_review": true
     },
     "iaai:46814997": {
-      "seen": "2026-12-24T22:20:27.113151+00:00",
+      "seen": "2026-12-25T03:54:03.337768+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44867,7 +44867,7 @@
       "needs_manual_review": true
     },
     "iaai:45036181": {
-      "seen": "2026-12-24T22:20:27.113176+00:00",
+      "seen": "2026-12-25T03:54:03.337799+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44878,7 +44878,7 @@
       "needs_manual_review": true
     },
     "iaai:47245472": {
-      "seen": "2026-12-24T22:20:27.113183+00:00",
+      "seen": "2026-12-25T03:54:03.337807+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44889,7 +44889,7 @@
       "needs_manual_review": true
     },
     "iaai:47126553": {
-      "seen": "2026-12-24T22:20:27.113199+00:00",
+      "seen": "2026-12-25T03:54:03.337815+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44900,7 +44900,7 @@
       "needs_manual_review": true
     },
     "iaai:47026071": {
-      "seen": "2026-12-24T22:20:27.113205+00:00",
+      "seen": "2026-12-25T03:54:03.337822+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44911,7 +44911,7 @@
       "needs_manual_review": true
     },
     "iaai:47009194": {
-      "seen": "2026-12-24T22:20:27.113212+00:00",
+      "seen": "2026-12-25T03:54:03.337829+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44922,7 +44922,7 @@
       "needs_manual_review": true
     },
     "iaai:47039079": {
-      "seen": "2026-12-24T22:20:27.113230+00:00",
+      "seen": "2026-12-25T03:54:03.337845+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44933,7 +44933,7 @@
       "needs_manual_review": true
     },
     "iaai:47119448": {
-      "seen": "2026-12-24T22:20:27.113247+00:00",
+      "seen": "2026-12-25T03:54:03.337877+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44944,7 +44944,7 @@
       "needs_manual_review": true
     },
     "iaai:46708447": {
-      "seen": "2026-12-24T22:20:27.113285+00:00",
+      "seen": "2026-12-25T03:54:03.337916+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44955,7 +44955,7 @@
       "needs_manual_review": true
     },
     "iaai:47368007": {
-      "seen": "2026-12-24T22:20:27.113292+00:00",
+      "seen": "2026-12-25T03:54:03.337922+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44966,12 +44966,45 @@
       "needs_manual_review": true
     },
     "iaai:47349970": {
-      "seen": "2026-12-24T22:20:27.113307+00:00",
+      "seen": "2026-12-25T03:54:03.337940+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
       "lot_id": "47349970",
       "url": "https://www.iaai.com/VehicleDetail/47349970~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46954540": {
+      "seen": "2026-12-25T03:54:03.337704+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46954540",
+      "url": "https://www.iaai.com/VehicleDetail/46954540~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47364065": {
+      "seen": "2026-12-25T03:54:03.337863+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47364065",
+      "url": "https://www.iaai.com/VehicleDetail/47364065~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47327991": {
+      "seen": "2026-12-25T03:54:03.337870+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47327991",
+      "url": "https://www.iaai.com/VehicleDetail/47327991~US",
       "model": "tesla model 3",
       "damage": "",
       "needs_manual_review": true
