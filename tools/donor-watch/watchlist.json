@@ -1,7 +1,7 @@
 {
   "lots": {
     "copart:17694723": {
-      "seen": "2026-12-31T13:40:40.366997+00:00",
+      "seen": "2026-12-31T22:57:44.818073+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -39,7 +39,7 @@
       "url": "https://www.copart.com/lot/25875430"
     },
     "copart:26503690": {
-      "seen": "2026-12-31T13:40:40.367058+00:00",
+      "seen": "2026-12-31T22:57:44.818150+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -58,7 +58,7 @@
       "url": "https://www.copart.com/lot/26503690"
     },
     "copart:26691389": {
-      "seen": "2026-12-31T13:40:40.367080+00:00",
+      "seen": "2026-12-31T22:57:44.818172+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -77,7 +77,7 @@
       "url": "https://www.copart.com/lot/26691389"
     },
     "copart:28170579": {
-      "seen": "2026-12-31T13:40:40.367091+00:00",
+      "seen": "2026-12-31T22:57:44.818184+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -96,7 +96,7 @@
       "url": "https://www.copart.com/lot/28170579"
     },
     "copart:28923079": {
-      "seen": "2026-12-31T13:40:40.367099+00:00",
+      "seen": "2026-12-31T22:57:44.818193+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -134,7 +134,7 @@
       "url": "https://www.copart.com/lot/29700370"
     },
     "copart:30172200": {
-      "seen": "2026-12-31T13:40:40.367106+00:00",
+      "seen": "2026-12-31T22:57:44.818201+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -172,7 +172,7 @@
       "url": "https://www.copart.com/lot/30356560"
     },
     "copart:31491332": {
-      "seen": "2026-12-31T13:40:40.367112+00:00",
+      "seen": "2026-12-31T22:57:44.818209+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -210,7 +210,7 @@
       "url": "https://www.copart.com/lot/31696251"
     },
     "copart:31952712": {
-      "seen": "2026-12-31T13:40:40.367119+00:00",
+      "seen": "2026-12-31T22:57:44.818216+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -305,7 +305,7 @@
       "url": "https://www.copart.com/lot/33136450"
     },
     "copart:33816009": {
-      "seen": "2026-12-31T13:40:40.367124+00:00",
+      "seen": "2026-12-31T22:57:44.818223+00:00",
       "verdict": "reject",
       "human": "pending",
       "source": "copart",
@@ -1514,7 +1514,7 @@
       "needs_manual_review": true
     },
     "copart:34942429": {
-      "seen": "2026-12-31T13:40:40.367166+00:00",
+      "seen": "2026-12-31T22:57:44.818264+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -2589,7 +2589,7 @@
       "needs_manual_review": true
     },
     "copart:35132240": {
-      "seen": "2026-12-31T13:40:40.367177+00:00",
+      "seen": "2026-12-31T22:57:44.818276+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -10923,7 +10923,7 @@
       "needs_manual_review": true
     },
     "copart:36488673": {
-      "seen": "2026-12-31T13:40:40.367187+00:00",
+      "seen": "2026-12-31T22:57:44.818287+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -21933,7 +21933,7 @@
       "needs_manual_review": true
     },
     "iaai:44521573": {
-      "seen": "2026-09-29T17:17:18.189176+00:00",
+      "seen": "2026-12-31T22:57:44.819296+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -31560,7 +31560,7 @@
       "needs_manual_review": true
     },
     "copart:36750391": {
-      "seen": "2026-12-31T13:40:40.367196+00:00",
+      "seen": "2026-12-31T22:57:44.818298+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -32107,7 +32107,7 @@
       "needs_manual_review": true
     },
     "copart:34151211": {
-      "seen": "2026-12-31T13:40:40.367138+00:00",
+      "seen": "2026-12-31T22:57:44.818237+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -36520,7 +36520,7 @@
       "needs_manual_review": true
     },
     "iaai:46766489": {
-      "seen": "2026-12-28T15:07:38.551371+00:00",
+      "seen": "2026-12-31T22:57:44.818505+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -37785,7 +37785,7 @@
       "needs_manual_review": true
     },
     "copart:36925234": {
-      "seen": "2026-12-31T13:40:40.367208+00:00",
+      "seen": "2026-12-31T22:57:44.818312+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -37947,7 +37947,7 @@
       "needs_manual_review": true
     },
     "copart:36995903": {
-      "seen": "2026-12-31T13:40:40.367215+00:00",
+      "seen": "2026-12-31T22:57:44.818321+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -39374,7 +39374,7 @@
       "needs_manual_review": true
     },
     "copart:36998864": {
-      "seen": "2026-12-31T13:40:40.367224+00:00",
+      "seen": "2026-12-31T22:57:44.818330+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -39833,7 +39833,7 @@
       "needs_manual_review": true
     },
     "iaai:47258705": {
-      "seen": "2026-12-29T14:14:29.960945+00:00",
+      "seen": "2026-12-31T22:57:44.818881+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -40952,7 +40952,7 @@
       "needs_manual_review": true
     },
     "copart:37036862": {
-      "seen": "2026-12-31T13:40:40.367232+00:00",
+      "seen": "2026-12-31T22:57:44.818339+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "copart",
@@ -41389,7 +41389,7 @@
       "needs_manual_review": true
     },
     "copart:37103204": {
-      "seen": "2026-12-31T13:40:40.367239+00:00",
+      "seen": "2026-12-31T22:57:44.818347+00:00",
       "verdict": "match",
       "human": "pending",
       "source": "copart",
@@ -42189,7 +42189,7 @@
       "needs_manual_review": true
     },
     "copart:33839851": {
-      "seen": "2026-12-31T13:40:40.367131+00:00",
+      "seen": "2026-12-31T22:57:44.818229+00:00",
       "verdict": "reject",
       "human": "pending",
       "source": "copart",
@@ -42505,7 +42505,7 @@
       "needs_manual_review": true
     },
     "iaai:47372523": {
-      "seen": "2026-12-22T04:53:15.628415+00:00",
+      "seen": "2026-12-31T22:57:44.819366+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43022,7 +43022,7 @@
       "needs_manual_review": true
     },
     "iaai:47250423": {
-      "seen": "2026-12-28T15:07:38.551402+00:00",
+      "seen": "2026-12-31T22:57:44.818635+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43242,7 +43242,7 @@
       "needs_manual_review": true
     },
     "iaai:46655684": {
-      "seen": "2026-12-29T14:14:29.961159+00:00",
+      "seen": "2026-12-31T22:57:44.819267+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -43638,7 +43638,7 @@
       "needs_manual_review": true
     },
     "iaai:47384740": {
-      "seen": "2026-12-29T14:14:29.960911+00:00",
+      "seen": "2026-12-31T22:57:44.818867+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44416,7 +44416,7 @@
       "needs_manual_review": true
     },
     "iaai:47161005": {
-      "seen": "2026-12-28T15:07:38.551363+00:00",
+      "seen": "2026-12-31T22:57:44.818496+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44427,7 +44427,7 @@
       "needs_manual_review": true
     },
     "iaai:47302183": {
-      "seen": "2026-12-28T15:07:38.551378+00:00",
+      "seen": "2026-12-31T22:57:44.818602+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44471,7 +44471,7 @@
       "needs_manual_review": true
     },
     "iaai:47147734": {
-      "seen": "2026-12-28T15:07:38.551439+00:00",
+      "seen": "2026-12-31T22:57:44.818689+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44526,7 +44526,7 @@
       "needs_manual_review": true
     },
     "iaai:47165017": {
-      "seen": "2026-12-29T14:14:29.960955+00:00",
+      "seen": "2026-12-31T22:57:44.818947+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44548,7 +44548,7 @@
       "needs_manual_review": true
     },
     "iaai:46763292": {
-      "seen": "2026-12-29T14:14:29.960985+00:00",
+      "seen": "2026-12-31T22:57:44.819001+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44570,7 +44570,7 @@
       "needs_manual_review": true
     },
     "iaai:46829496": {
-      "seen": "2026-12-29T14:14:29.961025+00:00",
+      "seen": "2026-12-31T22:57:44.819125+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44603,7 +44603,7 @@
       "needs_manual_review": true
     },
     "iaai:47147250": {
-      "seen": "2026-12-29T14:14:29.961072+00:00",
+      "seen": "2026-12-31T22:57:44.819189+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44614,7 +44614,7 @@
       "needs_manual_review": true
     },
     "iaai:47146715": {
-      "seen": "2026-12-29T14:14:29.961082+00:00",
+      "seen": "2026-12-31T22:57:44.819201+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44647,7 +44647,7 @@
       "needs_manual_review": true
     },
     "iaai:47180902": {
-      "seen": "2026-12-29T14:14:29.961150+00:00",
+      "seen": "2026-12-31T22:57:44.819238+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -44669,7 +44669,7 @@
       "needs_manual_review": true
     },
     "iaai:47250723": {
-      "seen": "2026-12-30T13:25:03.174773+00:00",
+      "seen": "2026-12-31T22:57:44.819423+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -45021,7 +45021,7 @@
       "needs_manual_review": true
     },
     "iaai:44634766": {
-      "seen": "2026-12-28T15:07:38.551482+00:00",
+      "seen": "2026-12-31T22:57:44.818829+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -45043,7 +45043,7 @@
       "needs_manual_review": true
     },
     "iaai:46581756": {
-      "seen": "2026-12-29T14:14:29.961035+00:00",
+      "seen": "2026-12-31T22:57:44.819137+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -45219,7 +45219,7 @@
       "needs_manual_review": true
     },
     "iaai:47440369": {
-      "seen": "2026-12-30T13:25:03.174741+00:00",
+      "seen": "2026-12-31T22:57:44.819333+00:00",
       "verdict": "review",
       "human": "pending",
       "source": "iaai",
@@ -45632,6 +45632,886 @@
       "source": "iaai",
       "lot_id": "47046615",
       "url": "https://www.iaai.com/VehicleDetail/47046615~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47353095": {
+      "seen": "2026-12-31T22:57:44.818363+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47353095",
+      "url": "https://www.iaai.com/VehicleDetail/47353095~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47275853": {
+      "seen": "2026-12-31T22:57:44.818374+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47275853",
+      "url": "https://www.iaai.com/VehicleDetail/47275853~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47256570": {
+      "seen": "2026-12-31T22:57:44.818388+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47256570",
+      "url": "https://www.iaai.com/VehicleDetail/47256570~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47136054": {
+      "seen": "2026-12-31T22:57:44.818402+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47136054",
+      "url": "https://www.iaai.com/VehicleDetail/47136054~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47084984": {
+      "seen": "2026-12-31T22:57:44.818412+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47084984",
+      "url": "https://www.iaai.com/VehicleDetail/47084984~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47055845": {
+      "seen": "2026-12-31T22:57:44.818421+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47055845",
+      "url": "https://www.iaai.com/VehicleDetail/47055845~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46926694": {
+      "seen": "2026-12-31T22:57:44.818431+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46926694",
+      "url": "https://www.iaai.com/VehicleDetail/46926694~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46694373": {
+      "seen": "2026-12-31T22:57:44.818440+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46694373",
+      "url": "https://www.iaai.com/VehicleDetail/46694373~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:45766942": {
+      "seen": "2026-12-31T22:57:44.818449+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "45766942",
+      "url": "https://www.iaai.com/VehicleDetail/45766942~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47465888": {
+      "seen": "2026-12-31T22:57:44.818457+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47465888",
+      "url": "https://www.iaai.com/VehicleDetail/47465888~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46983003": {
+      "seen": "2026-12-31T22:57:44.818471+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46983003",
+      "url": "https://www.iaai.com/VehicleDetail/46983003~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46171334": {
+      "seen": "2026-12-31T22:57:44.818482+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46171334",
+      "url": "https://www.iaai.com/VehicleDetail/46171334~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47479404": {
+      "seen": "2026-12-31T22:57:44.818515+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47479404",
+      "url": "https://www.iaai.com/VehicleDetail/47479404~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47427107": {
+      "seen": "2026-12-31T22:57:44.818524+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47427107",
+      "url": "https://www.iaai.com/VehicleDetail/47427107~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47408766": {
+      "seen": "2026-12-31T22:57:44.818533+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47408766",
+      "url": "https://www.iaai.com/VehicleDetail/47408766~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47394308": {
+      "seen": "2026-12-31T22:57:44.818546+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47394308",
+      "url": "https://www.iaai.com/VehicleDetail/47394308~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47391820": {
+      "seen": "2026-12-31T22:57:44.818556+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47391820",
+      "url": "https://www.iaai.com/VehicleDetail/47391820~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47366329": {
+      "seen": "2026-12-31T22:57:44.818564+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47366329",
+      "url": "https://www.iaai.com/VehicleDetail/47366329~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47332060": {
+      "seen": "2026-12-31T22:57:44.818577+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47332060",
+      "url": "https://www.iaai.com/VehicleDetail/47332060~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47310915": {
+      "seen": "2026-12-31T22:57:44.818589+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47310915",
+      "url": "https://www.iaai.com/VehicleDetail/47310915~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47301182": {
+      "seen": "2026-12-31T22:57:44.818610+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47301182",
+      "url": "https://www.iaai.com/VehicleDetail/47301182~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47300331": {
+      "seen": "2026-12-31T22:57:44.818622+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47300331",
+      "url": "https://www.iaai.com/VehicleDetail/47300331~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47180894": {
+      "seen": "2026-12-31T22:57:44.818647+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47180894",
+      "url": "https://www.iaai.com/VehicleDetail/47180894~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47172928": {
+      "seen": "2026-12-31T22:57:44.818655+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47172928",
+      "url": "https://www.iaai.com/VehicleDetail/47172928~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47152677": {
+      "seen": "2026-12-31T22:57:44.818663+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47152677",
+      "url": "https://www.iaai.com/VehicleDetail/47152677~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47148180": {
+      "seen": "2026-12-31T22:57:44.818675+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47148180",
+      "url": "https://www.iaai.com/VehicleDetail/47148180~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47133419": {
+      "seen": "2026-12-31T22:57:44.818702+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47133419",
+      "url": "https://www.iaai.com/VehicleDetail/47133419~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47099316": {
+      "seen": "2026-12-31T22:57:44.818716+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47099316",
+      "url": "https://www.iaai.com/VehicleDetail/47099316~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47088466": {
+      "seen": "2026-12-31T22:57:44.818724+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47088466",
+      "url": "https://www.iaai.com/VehicleDetail/47088466~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47082559": {
+      "seen": "2026-12-31T22:57:44.818736+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47082559",
+      "url": "https://www.iaai.com/VehicleDetail/47082559~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47061516": {
+      "seen": "2026-12-31T22:57:44.818745+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47061516",
+      "url": "https://www.iaai.com/VehicleDetail/47061516~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47031817": {
+      "seen": "2026-12-31T22:57:44.818753+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47031817",
+      "url": "https://www.iaai.com/VehicleDetail/47031817~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47011282": {
+      "seen": "2026-12-31T22:57:44.818766+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47011282",
+      "url": "https://www.iaai.com/VehicleDetail/47011282~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46943216": {
+      "seen": "2026-12-31T22:57:44.818779+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46943216",
+      "url": "https://www.iaai.com/VehicleDetail/46943216~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46921878": {
+      "seen": "2026-12-31T22:57:44.818787+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46921878",
+      "url": "https://www.iaai.com/VehicleDetail/46921878~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46717545": {
+      "seen": "2026-12-31T22:57:44.818796+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46717545",
+      "url": "https://www.iaai.com/VehicleDetail/46717545~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46599804": {
+      "seen": "2026-12-31T22:57:44.818804+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46599804",
+      "url": "https://www.iaai.com/VehicleDetail/46599804~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47442813": {
+      "seen": "2026-12-31T22:57:44.818842+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47442813",
+      "url": "https://www.iaai.com/VehicleDetail/47442813~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47408888": {
+      "seen": "2026-12-31T22:57:44.818853+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47408888",
+      "url": "https://www.iaai.com/VehicleDetail/47408888~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47231274": {
+      "seen": "2026-12-31T22:57:44.818894+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47231274",
+      "url": "https://www.iaai.com/VehicleDetail/47231274~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47219962": {
+      "seen": "2026-12-31T22:57:44.818904+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47219962",
+      "url": "https://www.iaai.com/VehicleDetail/47219962~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47203234": {
+      "seen": "2026-12-31T22:57:44.818912+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47203234",
+      "url": "https://www.iaai.com/VehicleDetail/47203234~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47192283": {
+      "seen": "2026-12-31T22:57:44.818921+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47192283",
+      "url": "https://www.iaai.com/VehicleDetail/47192283~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47175453": {
+      "seen": "2026-12-31T22:57:44.818934+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47175453",
+      "url": "https://www.iaai.com/VehicleDetail/47175453~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47067618": {
+      "seen": "2026-12-31T22:57:44.818959+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47067618",
+      "url": "https://www.iaai.com/VehicleDetail/47067618~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47009149": {
+      "seen": "2026-12-31T22:57:44.818967+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47009149",
+      "url": "https://www.iaai.com/VehicleDetail/47009149~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46965615": {
+      "seen": "2026-12-31T22:57:44.818980+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46965615",
+      "url": "https://www.iaai.com/VehicleDetail/46965615~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46818445": {
+      "seen": "2026-12-31T22:57:44.818988+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46818445",
+      "url": "https://www.iaai.com/VehicleDetail/46818445~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46365131": {
+      "seen": "2026-12-31T22:57:44.819013+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46365131",
+      "url": "https://www.iaai.com/VehicleDetail/46365131~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46129110": {
+      "seen": "2026-12-31T22:57:44.819021+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46129110",
+      "url": "https://www.iaai.com/VehicleDetail/46129110~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:45975744": {
+      "seen": "2026-12-31T22:57:44.819029+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "45975744",
+      "url": "https://www.iaai.com/VehicleDetail/45975744~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47464146": {
+      "seen": "2026-12-31T22:57:44.819041+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47464146",
+      "url": "https://www.iaai.com/VehicleDetail/47464146~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47363819": {
+      "seen": "2026-12-31T22:57:44.819049+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47363819",
+      "url": "https://www.iaai.com/VehicleDetail/47363819~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47199944": {
+      "seen": "2026-12-31T22:57:44.819062+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47199944",
+      "url": "https://www.iaai.com/VehicleDetail/47199944~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47178582": {
+      "seen": "2026-12-31T22:57:44.819074+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47178582",
+      "url": "https://www.iaai.com/VehicleDetail/47178582~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47108442": {
+      "seen": "2026-12-31T22:57:44.819083+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47108442",
+      "url": "https://www.iaai.com/VehicleDetail/47108442~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47071594": {
+      "seen": "2026-12-31T22:57:44.819091+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47071594",
+      "url": "https://www.iaai.com/VehicleDetail/47071594~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46991302": {
+      "seen": "2026-12-31T22:57:44.819112+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46991302",
+      "url": "https://www.iaai.com/VehicleDetail/46991302~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46286054": {
+      "seen": "2026-12-31T22:57:44.819145+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46286054",
+      "url": "https://www.iaai.com/VehicleDetail/46286054~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46075773": {
+      "seen": "2026-12-31T22:57:44.819153+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46075773",
+      "url": "https://www.iaai.com/VehicleDetail/46075773~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47408742": {
+      "seen": "2026-12-31T22:57:44.819161+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47408742",
+      "url": "https://www.iaai.com/VehicleDetail/47408742~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47319449": {
+      "seen": "2026-12-31T22:57:44.819169+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47319449",
+      "url": "https://www.iaai.com/VehicleDetail/47319449~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47300925": {
+      "seen": "2026-12-31T22:57:44.819177+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47300925",
+      "url": "https://www.iaai.com/VehicleDetail/47300925~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46832670": {
+      "seen": "2026-12-31T22:57:44.819209+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46832670",
+      "url": "https://www.iaai.com/VehicleDetail/46832670~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47478178": {
+      "seen": "2026-12-31T22:57:44.819217+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47478178",
+      "url": "https://www.iaai.com/VehicleDetail/47478178~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47197914": {
+      "seen": "2026-12-31T22:57:44.819225+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47197914",
+      "url": "https://www.iaai.com/VehicleDetail/47197914~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47118207": {
+      "seen": "2026-12-31T22:57:44.819245+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47118207",
+      "url": "https://www.iaai.com/VehicleDetail/47118207~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46927031": {
+      "seen": "2026-12-31T22:57:44.819254+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46927031",
+      "url": "https://www.iaai.com/VehicleDetail/46927031~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47122675": {
+      "seen": "2026-12-31T22:57:44.819274+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47122675",
+      "url": "https://www.iaai.com/VehicleDetail/47122675~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:46628941": {
+      "seen": "2026-12-31T22:57:44.819287+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "46628941",
+      "url": "https://www.iaai.com/VehicleDetail/46628941~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47460877": {
+      "seen": "2026-12-31T22:57:44.819309+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47460877",
+      "url": "https://www.iaai.com/VehicleDetail/47460877~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47459703": {
+      "seen": "2026-12-31T22:57:44.819320+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47459703",
+      "url": "https://www.iaai.com/VehicleDetail/47459703~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47410596": {
+      "seen": "2026-12-31T22:57:44.819340+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47410596",
+      "url": "https://www.iaai.com/VehicleDetail/47410596~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47402394": {
+      "seen": "2026-12-31T22:57:44.819353+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47402394",
+      "url": "https://www.iaai.com/VehicleDetail/47402394~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47298996": {
+      "seen": "2026-12-31T22:57:44.819374+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47298996",
+      "url": "https://www.iaai.com/VehicleDetail/47298996~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47288351": {
+      "seen": "2026-12-31T22:57:44.819388+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47288351",
+      "url": "https://www.iaai.com/VehicleDetail/47288351~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47281035": {
+      "seen": "2026-12-31T22:57:44.819401+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47281035",
+      "url": "https://www.iaai.com/VehicleDetail/47281035~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47260931": {
+      "seen": "2026-12-31T22:57:44.819410+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47260931",
+      "url": "https://www.iaai.com/VehicleDetail/47260931~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47247047": {
+      "seen": "2026-12-31T22:57:44.819431+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47247047",
+      "url": "https://www.iaai.com/VehicleDetail/47247047~US",
+      "model": "tesla model 3",
+      "damage": "",
+      "needs_manual_review": true
+    },
+    "iaai:47215326": {
+      "seen": "2026-12-31T22:57:44.819442+00:00",
+      "verdict": "review",
+      "human": "pending",
+      "source": "iaai",
+      "lot_id": "47215326",
+      "url": "https://www.iaai.com/VehicleDetail/47215326~US",
       "model": "tesla model 3",
       "damage": "",
       "needs_manual_review": true
